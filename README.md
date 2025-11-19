@@ -25,31 +25,57 @@ A Spring Boot-based REST calculator application that provides both basic and sci
 
 ## Project Structure
 calculator/
+
 ├── src/
+
 │ ├── main/
+
 │ │ ├── java/com/example/calculator/
+
 │ │ │ ├── basic/
+
 │ │ │ │ └── BasicController.java
+
 │ │ │ ├── scientific/
+
 │ │ │ │ ├── ScientificController.java
+
 │ │ │ │ └── ScientificCalculatorService.java
+
 │ │ │ ├── config/
+
 │ │ │ │ ├── CalculatorResponseEntityExceptionHandler.java
+
 │ │ │ │ └── SwaggerConfig.java
+
 │ │ │ ├── model/
+
 │ │ │ │ ├── ApiResult.java
+
 │ │ │ │ └── ResultBuilder.java
+
 │ │ │ └── CalculatorApplication.java
+
 │ │ └── resources/
+
 │ │ └── application.properties
+
 │ └── test/
+
 │ └── java/com/example/calculator/
+
 │ ├── CalculatorApplicationTests.java
+
 │ └── ScientificCalculatorServiceTest.java
+
 ├── .mvn/
+
 ├── mvnw
+
 ├── mvnw.cmd
+
 ├── pom.xml
+
 └── .gitignore
 
 
@@ -185,3 +211,4 @@ VS Code
 ## License
 This project is licensed under the Apache License 2.0 - see the LICENSE file for details.
 #
+
